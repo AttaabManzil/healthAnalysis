@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Health Analysis Data</title>
+  <link rel="stylesheet" href="./health_analysis.css">
+</head>
+<body>
+
+  <header>
+    <h1>Health Analysis Census</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html" id="home">Home</a></li>
+        <li><a href="health_contact.html" id="contact">Contact Us</a></li>
+        <li>
+          <input type="text" id="conditionInput" placeholder="Enter a health condition">
+          <button id="btnSearch">Search</button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <section class="analysisForm">
+      <h2>Healthcare Data Analysis</h2>
+      <form id="patientForm">
+        <fieldset>
+          <legend>Patient Information</legend>
+
+          <div>
+            <label for="name">Name:</label>
+            <input type="text" id="name" required>
+          </div>
+
+          <div>
+            <label>Gender:</label>
+            <label for="male">Male</label>
+            <input type="radio" name="gender" id="male" value="Male">
+            <label for="female">Female</label>
+            <input type="radio" name="gender" id="female" value="Female">
+          </div>
+
+          <div>
+            <label for="age">Age:</label>
+            <input type="number" id="age" min="0" required>
+          </div>
+
+          <div>
+            <label for="condition">Condition:</label>
+            <select id="condition" required>
+              <option value="">Select condition</option>
+              <option value="Diabetes">Diabetes</option>
+              <option value="Thyroid">Thyroid</option>
+              <option value="High Blood Pressure">High Blood Pressure</option>
+            </select>
+          </div>
+
+          <button type="submit" id="addPatient">Add Patient</button>
+
+        </fieldset>
+      </form>
+
+      <h2>Analysis Report</h2>
+      <div id="report"></div>
+    </section>
+
+    <section class="searchCondition">
+      <div id="result"></div>
+    </section>
+
+  </main>
+
+  <script src="health_analysis.js"></script>
+</body>
+</html>
